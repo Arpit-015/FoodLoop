@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <rect width="640" height="400" rx="24" fill="#F0FDF4"/>
+  <circle cx="320" cy="196" r="112" fill="#D1FAE5"/>
+  <rect x="240" y="142" width="160" height="122" rx="16" fill="#FFFFFF" stroke="#166534" stroke-width="6"/>
+  <path d="M240 182H400" stroke="#166534" stroke-width="5"/>
+  <rect x="282" y="156" width="76" height="14" rx="7" fill="#22C55E"/>
+  <path d="M295 224L314 242L350 206" stroke="#15803D" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="320" y="346" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#14532D">Sealed Packaged Provisions</text>
+</svg>

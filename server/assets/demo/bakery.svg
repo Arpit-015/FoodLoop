@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <rect width="640" height="400" rx="24" fill="#F0FDF4"/>
+  <circle cx="320" cy="196" r="112" fill="#DCFCE7"/>
+  <path d="M225 225C225 170 266 138 320 138C374 138 415 170 415 225C415 245 398 258 378 258H262C242 258 225 245 225 225Z" fill="#FDE68A" stroke="#92400E" stroke-width="6"/>
+  <path d="M275 152L292 184M320 142L320 180M365 152L348 184" stroke="#B45309" stroke-width="5" stroke-linecap="round"/>
+  <text x="320" y="346" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#14532D">Bakery &amp; Dairy Surplus</text>
+</svg>

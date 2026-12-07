@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Environment variables
+.env
+server/.env
+client/.env
+.env.local
+
+# Build & logs
+client/dist/
+logs/
+*.log
+
+# Local uploads & temporary dev database
+server/uploads/
+server/.local-db/
+.DS_Store
+Thumbs.db
